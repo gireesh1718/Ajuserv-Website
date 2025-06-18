@@ -16,6 +16,7 @@
     "@angular/forms": "^19.2.0",
     "@angular/platform-browser": "^19.2.0",
     "@angular/router": "^19.2.0",
+    "@supabase/supabase-js": "^2.50.0",
     "aos": "^2.3.4",
     "ngx-cookie-service": "^15.0.0",
     "rxjs": "^7.8.1",
