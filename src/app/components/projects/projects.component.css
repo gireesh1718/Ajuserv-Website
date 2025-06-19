@@ -170,7 +170,7 @@
   position: relative;
   height: auto;
   min-height: 400px;
-  animation: slideIn 0.2s forwards, cardFloat 6s ease-in-out infinite;
+  /* animation: slideIn 0.2s forwards, cardFloat 6s ease-in-out infinite; */
 }
 
 /* Individual Card Styling with Staggered Animation Delays */
@@ -225,7 +225,7 @@
   background: linear-gradient(135deg, #f59e0b, #d97706);
 }
 
-.card-4, .card-12 {
+.card-4, .card-12 , .card-20{
   border-top: 4px solid #ef4444;
   animation-delay: calc(0.1s * 4), 4.5s;
 }
@@ -276,15 +276,15 @@
   background: linear-gradient(135deg, #10b981, #059669);
 }
 
-.card-7, .card-15 {
+.card-7, .card-15 , .card-21{
   border-top: 4px solid #f59e0b;
   animation-delay: calc(0.1s * 3), 3s;
 }
-.card-7 .project-category, .card-15 .project-category {
+.card-7 .project-category, .card-15 .project-category , .card-21 .project-category {
   background: rgba(245, 158, 11, 0.1);
   color: #f59e0b;
 }
-.card-7 .tech-tag, .card-15 .tech-tag {
+.card-7 .tech-tag, .card-15 .tech-tag , .card-21 .tech-tag{
   background: rgba(245, 158, 11, 0.1);
   color: #f59e0b;
   border-color: rgba(245, 158, 11, 0.3);
@@ -322,7 +322,7 @@
 
 .projects-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  /* grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); */
   gap: 24px;
   margin-bottom: 3rem;
 }

@@ -103,7 +103,7 @@ export class ApiService {
         githubUrl: '#'
       },
       {
-        id: 7,
+        id: 8,
         title: 'Mirror Chatbot',
         description: 'MirrorChatbot revolutionizes the landscape of conversational tools with its innovative approach, offering users an immersive experience where their input is mirrored back to them in real-time. Powered by Streamlit, its intuitive interface ensures seamless engagement, inviting users into dynamic conversations rich with spontaneity and creativity. Unlike traditional chatbots constrained by scripted responses, MirrorChat fosters interactive storytelling, self-reflection, and exploration of conversational dynamics. With Python at its core and a suite of NLP libraries, MirrorChat simplifies chatbot development, democratizing access to this technology across diverse skill levels. Say goodbye to the complexities of setup and deployment; MirrorChat streamlines the process, empowering users to dive into engaging conversations effortlessly.',
         image: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtpizJwmNChfWrLvSYOuvB6mI42b9UiTB4Mg&s',
@@ -114,7 +114,7 @@ export class ApiService {
         githubUrl: '#'
       },
       {
-        id: 8,
+        id: 9,
         title: 'Invoice Processing ',
         description: 'Revolutionize your document processing with our comprehensive solution leveraging Microsoft Power Automate and AI Builder. Say goodbye to manual data entry woes as our automated workflows seamlessly extract structured data from diverse document types including forms, invoices, and receipts, drastically reducing errors and accelerating processing times. Integrating effortlessly with your existing data systems, our solution ensures smooth data transfer for further analysis and processing. Designed for scalability and flexibility, our custom workflows adapt to varying document formats and structures, catering to your evolving needs as document volumes grow. Experience enhanced efficiency and accuracy with continuous improvement cycles, refining workflows based on feedback and performance metrics. Streamline your operations and unlock new levels of productivity with our innovative document processing solution.',
         image: 'https://ajuserv.com/projects/img/page8.png',
@@ -125,7 +125,7 @@ export class ApiService {
         githubUrl: '#'
       },
       {
-        id: 9,
+        id: 10,
         title: 'Document Processing for Structured data',
         description: 'Our document processing solution leverages Microsoft Power Automate and Azure Document Intelligence, specifically Azure Form Recognizer, to automate the extraction of structured data from unstructured documents like contracts, resumes, and emails. By integrating these technologies seamlessly, we eliminate the need for manual data extraction, reducing errors and accelerating data processing tasks. With Azure Document Intelligence continuously trained on diverse sample documents, our solution ensures high accuracy and adaptability to various document formats, enhancing efficiency and scalability. Through iterative refinement and integration with Power Automate workflows, we deliver a robust solution that optimizes accuracy, minimizes manual effort, and accommodates the growing volume of unstructured documents with ease.',
         image: 'https://ajuserv.com/projects/img/page6.png',
@@ -136,7 +136,7 @@ export class ApiService {
         githubUrl: '#'
       },
       {
-        id: 10,
+        id: 11,
         title: 'Document Processing for Unstructured data',
         description: 'Our solution addresses the challenges of manual invoice processing by leveraging Microsoft Power Automate and AI Builder to automate data extraction from invoices with both standardized and non-standardized templates. With custom workflows, we efficiently extract relevant information from invoices, whether they follow consistent layouts or vary in structure. By incorporating error handling mechanisms and validation checks, we ensure the accuracy and reliability of extracted data, minimizing errors and streamlining the entire process. Through continuous refinement and adaptation, our solution optimizes efficiency, scalability, and accuracy, offering a robust framework for invoice processing that significantly reduces manual effort and accelerates data extraction tasks.',
         image: 'https://ajuserv.com/projects/img/page7.png',
@@ -147,7 +147,7 @@ export class ApiService {
         githubUrl: '#'
       },
       {
-        id: 11,
+        id: 12,
         title: 'Image to Text Conversion',
         description: 'The Image-to-Text Conversion Workflow with Email Notification presents a robust solution to the challenges posed by manual text extraction from images. By harnessing the power of Power Automate, Microsoft Azure, and Azure Cognitive Services, this workflow streamlines the conversion process, benefiting organizations across various sectors. Tedious manual tasks are replaced with automated procedures, significantly reducing time and effort while minimizing errors. Integration with Azure Cognitive Services ensures accurate optical character recognition, while the incorporation of email notifications ensures timely communication and eliminates workflow bottlenecks. Ultimately, this solution enhances productivity, facilitates information accessibility, and fosters seamless collaboration within organizations, marking a significant advancement in document digitization and workflow efficiency.',
         image: 'https://ajuserv.com/projects/img/page9.png',
@@ -158,7 +158,7 @@ export class ApiService {
         githubUrl: '#'
       },
       {
-        id: 12,
+        id: 13,
         title: 'Enginnering Change Request',
         description: 'Our Engineering Change Request (ECR) solution integrates Power Apps, Power Automate, and SharePoint to streamline and modernize the ECR process. By replacing manual forms and disconnected systems with a centralized platform, we enhance efficiency, reduce errors, and improve collaboration among engineering, localization, vendor management, and quality teams. Automated workflows ensure timely routing of ECRs and trigger actions based on status changes, while real-time access to information increases transparency and visibility into ECR progress. This comprehensive solution addresses the inefficiencies, errors, and lack of transparency often associated with traditional ECR processes, empowering teams to drive impactful changes effectively.',
         image: 'https://ajuserv.com/projects/img/page5.png',
@@ -169,7 +169,7 @@ export class ApiService {
         githubUrl: '#'
       },
       {
-        id: 13,
+        id: 14,
         title: 'Batch Data Processing in Azure',
         description: 'Our solution employs Azure Data Lake Storage (ADLS) and Azure Databricks to streamline batch data processing, addressing challenges of inefficiency, errors, and transparency. Leveraging Apache Spark, we automate data ingestion, transformation, and loading, enhancing efficiency and ensuring consistent data quality. Through Azure Data Factory, we orchestrate scheduled transfers to ADLS, while Databricks notebooks handle data transformation tasks such as cleaning, schema definition, and validation. Our approach incorporates dimension and fact tables for robust data modelling, utilizing Spark SQL for complex transformations and aggregations. The integration with Power BI enables interactive dashboards for insightful data visualization, empowering users with self-service BI capabilities. This comprehensive solution offers improved efficiency, reduced errors, enhanced transparency, and scalability, catering to evolving data needs with agility and reliability.',
         image: 'https://ajuserv.com/projects/img/page3.png',
@@ -181,7 +181,7 @@ export class ApiService {
       },
 
       {
-        id: 14,
+        id: 15,
         title: 'Real-time Log Processing and Reporting in Azure',
         description: 'Introducing our cutting-edge solution: Real-time Log Processing and Reporting. Leveraging Azure Event Hubs for seamless ingestion of high-volume log files, Azure Stream Analytics for real-time data processing and insights extraction through T-SQL queries, and Power BI for dynamic visualization and sharing of live reports and dashboards, our solution empowers organizations to handle 10,000 files per second, enabling immediate action and informed decision-making. With our integrated approach, we ensure scalability, reliability, and actionable insights, transforming log data into valuable assets for real-time monitoring and analysis.',
         image: 'https://ajuserv.com/projects/img/page4.png',
@@ -192,7 +192,7 @@ export class ApiService {
         githubUrl: '#'
       },
       {
-        id: 15,
+        id: 16,
         title: 'Inventory Plugin Cloud Deployment',
         description: 'Utilizing Visual Studio Code (VSCode) for coding and editing and Python for backend development, the project aims to deploy the Inventory Co-Pilot Plugin to Microsoft Azures cloud infrastructure, ensuring seamless functionality and accessibility. This involves migrating the database to enable scalability, reliability, and efficient storage utilizing Azure services such as Blob Storage, Data Explorer, Repos, and Web App. Challenges include the need for scalable infrastructure, database performance optimization, limited plugin functionality, and collaboration inefficiencies. To address these, the project focuses on cloud deployment for scalability, leveraging Azure services for storage and analytics, implementing smooth migration processes, and enhancing collaboration using Azure Repos, thus streamlining development workflows and ensuring continuous operation of the plugin.',
         image: 'https://images.pexels.com/photos/8386426/pexels-photo-8386426.jpeg?auto=compress&cs=tinysrgb&w=800',
@@ -203,7 +203,7 @@ export class ApiService {
         githubUrl: '#'
       },
       {
-        id: 16,
+        id: 17,
         title: 'Live Streaming Using Microsoft Fabric ',
         description: 'Our Microsoft Fabric-powered live streaming solution enables telecom companies to process high-velocity data from IoT devices, network logs, and financial transactions in real time. By leveraging Fabric’s seamless integration with Azure services, we deliver instant analytics, anomaly detection, and predictive insights, helping telecom operators optimize network performance, reduce downtime, and enhance customer experiences.',
         image: 'https://ajuserv.com/projects/img/page.png',
@@ -214,7 +214,7 @@ export class ApiService {
         githubUrl: '#'
       },
       {
-        id: 17,
+        id: 18,
         title: 'Batch Processing Using Microsoft Fabric',
         description: 'Our Microsoft Fabric-based batch processing solution empowers telecom companies to efficiently handle large-scale data workloads, including network performance metrics, customer billing records, and operational logs, through a fully integrated cloud analytics platform. By leveraging Fabrics seamless integration of Notebooks for Spark-based data processing, Data Factory for pipeline orchestration, Lakehouse for unified storage, and Power BI for advanced analytics, we enable telecom operators to transform raw data into actionable insights with unprecedented speed and reliability. This solution delivers cost-effective scalability, reducing processing times from hours to minutes while ensuring enterprise-grade security and compliance—allowing telecom providers to optimize network performance, enhance customer experiences, and drive data-informed decision-making across their organization. The platforms built-in AI capabilities further enhance operations by enabling predictive analytics for churn prevention, fraud detection, and infrastructure maintenance.',
         image: 'https://ajuserv.com/projects/img/page2.png',
@@ -225,7 +225,7 @@ export class ApiService {
         githubUrl: '#'
       },
       {
-        id: 18,
+        id: 19,
         title: 'Medical Hospital Management Solution',
         description: 'Medical Hospital Management Solution leverages a centralized database-driven system to streamline and digitize key operational workflows across patient care, staff administration, and asset management. Built with full CRUD (Create, Read, Update, Delete) capabilities, the solution enables efficient data entry and maintenance for patients, doctors, medical equipment (including types and models), suppliers, user profiles, and financial account details. By replacing traditional, disconnected, and often manual systems with a unified platform, this solution improves accuracy, enhances collaboration among departments, and supports real-time access to critical information. It empowers hospital staff to manage daily operations more effectively while ensuring data consistency, operational transparency, and scalability for future healthcare IT needs.',
         image: 'https://www.bluebase.in/wp-content/uploads/2021/10/Hospital-Management-Software-software-development.jpg',
@@ -236,7 +236,7 @@ export class ApiService {
         githubUrl: '#'
       },
       {
-        id: 19,
+        id: 20,
         title: 'Counterfeit Application',
         description: 'The Counterfeit Application facilitates uploading and downloading of essential forms and documents via SharePoint, accessible by branches with role-based privileges. It supports Maker/Checker approval, email alerts, and report generation. Branches report counterfeit notes detected through various sources by entering details in the system and uploading required annexures (I, II, III, IV, VI, VIII, X). Upon submission, the system auto-triggers notifications to the FNVC team. FNVC verifies, updates NCRB, and generates police letters. Acknowledgements from police are uploaded for record. All physical notes are preserved by branches and submitted to RBI with proof. Monthly confirmation (including NIL cases) is mandatory.',
         image: '../assets/counterfiet.png',
