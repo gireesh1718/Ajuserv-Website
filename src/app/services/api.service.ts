@@ -174,7 +174,7 @@ export class ApiService {
         description: 'Our solution employs Azure Data Lake Storage (ADLS) and Azure Databricks to streamline batch data processing, addressing challenges of inefficiency, errors, and transparency. Leveraging Apache Spark, we automate data ingestion, transformation, and loading, enhancing efficiency and ensuring consistent data quality. Through Azure Data Factory, we orchestrate scheduled transfers to ADLS, while Databricks notebooks handle data transformation tasks such as cleaning, schema definition, and validation. Our approach incorporates dimension and fact tables for robust data modelling, utilizing Spark SQL for complex transformations and aggregations. The integration with Power BI enables interactive dashboards for insightful data visualization, empowering users with self-service BI capabilities. This comprehensive solution offers improved efficiency, reduced errors, enhanced transparency, and scalability, catering to evolving data needs with agility and reliability.',
         image: 'https://ajuserv.com/projects/img/page3.png',
         technologies: ['Azure Event Hubs', 'Apache Spark', 'Power BI'],
-        category: 'Data Engineer',
+        category: 'Data Engineering',
         featured: true,
         demoUrl: '#',
         githubUrl: '#'
@@ -186,7 +186,7 @@ export class ApiService {
         description: 'Introducing our cutting-edge solution: Real-time Log Processing and Reporting. Leveraging Azure Event Hubs for seamless ingestion of high-volume log files, Azure Stream Analytics for real-time data processing and insights extraction through T-SQL queries, and Power BI for dynamic visualization and sharing of live reports and dashboards, our solution empowers organizations to handle 10,000 files per second, enabling immediate action and informed decision-making. With our integrated approach, we ensure scalability, reliability, and actionable insights, transforming log data into valuable assets for real-time monitoring and analysis.',
         image: 'https://ajuserv.com/projects/img/page4.png',
         technologies: ['Azure Event Hubs', 'Azure Stream Analytics', 'Power BI'],
-        category: 'Data Engineer',
+        category: 'Data Engineering',
         featured: true,
         demoUrl: '#',
         githubUrl: '#'
@@ -208,7 +208,7 @@ export class ApiService {
         description: 'Our Microsoft Fabric-powered live streaming solution enables telecom companies to process high-velocity data from IoT devices, network logs, and financial transactions in real time. By leveraging Fabric’s seamless integration with Azure services, we deliver instant analytics, anomaly detection, and predictive insights, helping telecom operators optimize network performance, reduce downtime, and enhance customer experiences.',
         image: 'https://ajuserv.com/projects/img/page.png',
         technologies: ['Azure Event Hubs', 'Microsoft Fabric', 'Power BI'],
-        category: 'Data Engineer',
+        category: 'Data Engineering',
         featured: true,
         demoUrl: '#',
         githubUrl: '#'
@@ -219,7 +219,7 @@ export class ApiService {
         description: 'Our Microsoft Fabric-based batch processing solution empowers telecom companies to efficiently handle large-scale data workloads, including network performance metrics, customer billing records, and operational logs, through a fully integrated cloud analytics platform. By leveraging Fabrics seamless integration of Notebooks for Spark-based data processing, Data Factory for pipeline orchestration, Lakehouse for unified storage, and Power BI for advanced analytics, we enable telecom operators to transform raw data into actionable insights with unprecedented speed and reliability. This solution delivers cost-effective scalability, reducing processing times from hours to minutes while ensuring enterprise-grade security and compliance—allowing telecom providers to optimize network performance, enhance customer experiences, and drive data-informed decision-making across their organization. The platforms built-in AI capabilities further enhance operations by enabling predictive analytics for churn prevention, fraud detection, and infrastructure maintenance.',
         image: 'https://ajuserv.com/projects/img/page2.png',
         technologies: ['Notebooks', 'Microsoft Fabric', 'Power BI'],
-        category: 'Data Engineer',
+        category: 'Data Engineering',
         featured: false,
         demoUrl: '#',
         githubUrl: '#'
