@@ -24,87 +24,82 @@ export class ExpertTeamComponent implements OnInit {
   teamMembers: TeamMember[] = [
     {
       id: '1',
-      name: 'Sarah Johnson',
-      position: 'Chief Executive Officer',
-      image: 'https://images.pexels.com/photos/3756679/pexels-photo-3756679.jpeg?auto=compress&cs=tinysrgb&w=400',
+      name: 'Dinesh Vitakula',
+      position: 'Technical Consultant',
+      image: 'assets/Expert_Team/Dinesh.jpg',
       socialLinks: {
-        linkedin: 'https://linkedin.com/in/sarah-johnson',
-        twitter: 'https://twitter.com/sarahjohnson',
-        email: 'sarah@company.com'
+        linkedin: 'https://www.linkedin.com/in/dineshvitakula?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app',
+        email: 'Dinesh_Vitakula@ajuserv.com'
       }
     },
-    {
+        {
       id: '2',
-      name: 'Michael Chen',
-      position: 'Operations Manager',
-      image: 'https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg?auto=compress&cs=tinysrgb&w=400',
+      name: 'Prajwal Sankar Kolakaluri',
+      position: 'Sr .Software Engineer',
+      image: 'assets/Expert_Team/Prajwal.jpg',
       socialLinks: {
-        linkedin: 'https://linkedin.com/in/michael-chen',
-        email: 'michael@company.com'
+        linkedin: 'https://www.linkedin.com/in/prajwal-sankar-kolakaluri/',
+        email: 'PrajwalSankar_Kolakaluri@ajuserv.com'
       }
     },
     {
       id: '3',
-      name: 'Emily Rodriguez',
-      position: 'Technical Team Lead',
-      image: 'https://images.pexels.com/photos/3782235/pexels-photo-3782235.jpeg?auto=compress&cs=tinysrgb&w=400',
+      name: 'Sai Achyuth Chittemsetty',
+      position: 'Software Engineer',
+      image: 'assets/Expert_Team/Achuth.jpeg',
       socialLinks: {
-        linkedin: 'https://linkedin.com/in/emily-rodriguez',
-        twitter: 'https://twitter.com/emilydev',
-        email: 'emily@company.com'
+        linkedin: 'https://www.linkedin.com/in/sai-achyuth',
+        email: 'SaiAchyuth_Chittemsetty@ajuserv.com'
       }
     },
     {
       id: '4',
-      name: 'David Lee',
-      position: 'Marketing Director',
-      image: 'https://images.pexels.com/photos/1516680/pexels-photo-1516680.jpeg?auto=compress&cs=tinysrgb&w=400',
+      name: 'Ragini Daram',
+      position: 'Software Engineer',
+      image: 'assets/Expert_Team/Ragini.jpg',
       socialLinks: {
-        linkedin: 'https://linkedin.com/in/david-lee',
-        twitter: 'https://twitter.com/davidmarketing',
-        email: 'david@company.com'
+        linkedin: 'https://www.linkedin.com/in/ragini-d-502b70265',
+        email: 'Ragini_Daram@ajuserv.com'
       }
     },
     {
       id: '5',
-      name: 'Jessica Kim',
-      position: 'Product Manager',
-      image: 'https://images.pexels.com/photos/3760341/pexels-photo-3760341.jpeg?auto=compress&cs=tinysrgb&w=400',
+      name: 'Ravindra Reddy Varra',
+      position: 'Software Engineer',
+      image: 'assets/Expert_Team/Ravi.jpg',
       socialLinks: {
-        linkedin: 'https://linkedin.com/in/jessica-kim',
-        email: 'jessica@company.com'
+        linkedin: 'https://www.linkedin.com/in/ravindra-reddy-8a6ba92a3/',
+        email: 'RavindraReddy_Varra@ajuserv.com'
       }
     },
     {
       id: '6',
-      name: 'Alex Rodriguez',
-      position: 'Head of Cybersecurity',
-      image: 'https://images.pexels.com/photos/2182970/pexels-photo-2182970.jpeg?auto=compress&cs=tinysrgb&w=400',
+      name: 'KumaraSwamy Pacharla',
+      position: 'Software Engineer',
+      image: 'assets/Expert_Team/Kumar.jpg',
       socialLinks: {
-        linkedin: 'https://linkedin.com/in/alex-rodriguez',
-        twitter: 'https://twitter.com/alexsec',
-        email: 'alex@company.com'
+        linkedin: 'https://www.linkedin.com/in/kumar-swamy-pacharla/',
+        email: 'KumarSwamy_Pacharla@ajuserv.com'
       }
     },
     {
       id: '7',
-      name: 'Maria Garcia',
-      position: 'UX Design Director',
-      image: 'https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=400',
+      name: 'Sri Varshini Reddy Kaku',
+      position: 'Associate Software Engineer',
+      image: 'assets/Expert_Team/Varsha.jpg',
       socialLinks: {
-        linkedin: 'https://linkedin.com/in/maria-garcia',
-        email: 'maria@company.com'
+        linkedin: 'https://www.linkedin.com/in/sri-varshini-reddy-kaku-7872022a9?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app',
+        email: 'SriVarshiniReddy_Kaku@ajuserv.com'
       }
     },
     {
       id: '8',
-      name: 'Robert Wilson',
-      position: 'Chief Technology Officer',
-      image: 'https://images.pexels.com/photos/1681010/pexels-photo-1681010.jpeg?auto=compress&cs=tinysrgb&w=400',
+      name: 'Vamsi Thallapelli',
+      position: 'Associate Software Engineer',
+      image: 'assets/Expert_Team/Vamsi.jpg',
       socialLinks: {
-        linkedin: 'https://linkedin.com/in/robert-wilson',
-        twitter: 'https://twitter.com/roberttech',
-        email: 'robert@company.com'
+        linkedin: 'https://www.linkedin.com/in/vamsi-thallapelli/',
+        email: 'Vamsi_Thallapelli@ajuserv.com'
       }
     }
   ];
