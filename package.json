@@ -19,6 +19,8 @@
     "@supabase/supabase-js": "^2.50.0",
     "aos": "^2.3.4",
     "ngx-cookie-service": "^15.0.0",
+    "ngx-owl-carousel-o": "^20.0.0",
+    "owl.carousel": "^2.3.4",
     "rxjs": "^7.8.1",
     "tslib": "^2.5.0",
     "zone.js": "~0.15.0"
@@ -28,6 +30,8 @@
     "@angular/cli": "^19.2.0",
     "@angular/compiler-cli": "^19.2.0",
     "@types/aos": "^3.0.7",
+    "@types/jest": "^30.0.0",
+    "@types/mocha": "^10.0.10",
     "@types/node": "^20.11.0",
     "typescript": "^5.8.2"
   }
