@@ -551,6 +551,7 @@
 .cta-button {
   display: inline-flex;
   align-items: center;
+  justify-items: center;
   gap: 0.5rem;
   background: rgb(15, 17, 30);
   color: white;
