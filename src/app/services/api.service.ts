@@ -9,7 +9,6 @@ import { Service } from '../models/service.model';
   providedIn: 'root'
 })
 export class ApiService {
-  // private baseUrl = 'https://api.example.com'; // Replace with your backend URL
   private backendUrl = 'http://localhost:3000';
   sendContactForm(formData: any): Observable<any> {
     return this.http.post(`${this.backendUrl}/send-email`, formData);
@@ -253,7 +252,7 @@ export class ApiService {
         id: 20,
         title: 'Counterfeit Application',
         description: 'The Counterfeit Application facilitates uploading and downloading of essential forms and documents via SharePoint, accessible by branches with role-based privileges. It supports Maker/Checker approval, email alerts, and report generation. Branches report counterfeit notes detected through various sources by entering details in the system and uploading required annexures (I, II, III, IV, VI, VIII, X). Upon submission, the system auto-triggers notifications to the FNVC team. FNVC verifies, updates NCRB, and generates police letters. Acknowledgements from police are uploaded for record. All physical notes are preserved by branches and submitted to RBI with proof. Monthly confirmation (including NIL cases) is mandatory.',
-        image: '../assets/counterfeit.jpg',
+        image: '../../assets/counterfeit.png',
         technologies: ['Share Point Online', 'React JS', 'Share Point Framework'],
         category: 'Web',
         featured: false,

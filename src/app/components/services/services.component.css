@@ -12,7 +12,7 @@
   left: 0;
   width: 100%;
   height: 100%;
-  background-image: url('/assets/serv1.png');
+  background: white;
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -27,7 +27,7 @@
   left: 0;
   width: 100%;
   height: 100%;
-  background: rgba(0, 0, 0, 0.4);
+  background: white;
   z-index: 1;
 }
 
@@ -58,15 +58,15 @@
 .section-title {
   font-size: 3rem;
   font-weight: 800;
-  color: white;
+  color: black;
   margin-bottom: 1rem;
   line-height: 1.2;
-  text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
 }
 
 .section-description {
   font-size: 1.25rem;
-  color: rgba(255,255,255,0.9);
+  color: black;
   max-width: 600px;
   margin: 0 auto;
   line-height: 1.6;
@@ -109,6 +109,7 @@
 .service-card:hover {
   transform: translateY(-5px);
   box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+  background: #317cbf; /* Card background color on hover */
 }
 
 .service-card:hover::before,
@@ -134,7 +135,7 @@
 
 .service-card:hover .service-icon {
   transform: rotate(5deg) scale(1.05);
-  background: linear-gradient(135deg, #317cbf, #2a6aad);
+  background: white; /* SVG background color on hover */
 }
 
 .icon-emoji {
@@ -142,11 +143,22 @@
   color: white;
 }
 
+.service-card:hover .icon-emoji {
+  color: #317cbf; /* SVG icon color on hover */
+}
+
 .service-title {
   font-size: 1.5rem;
   font-weight: 700;
   color: #1e293b;
   margin-bottom: 1rem;
+}
+
+/* Change color of title and description on hover */
+.service-card:hover .service-title,
+.service-card:hover .service-description,
+.service-card:hover .feature-item {
+  color: white;
 }
 
 .service-description {
@@ -187,6 +199,10 @@
   flex-shrink: 0;
 }
 
+.service-card:hover .feature-icon {
+  color: white;
+}
+
 .service-category {
   position: absolute;
   top: 1rem;
@@ -200,6 +216,22 @@
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.025em;
+}
+
+/* Update category badge colors on hover */
+.service-card:hover .category-ai {
+  background: white;
+  color: #92400e;
+}
+
+.service-card:hover .category-development {
+  background: white;
+  color: #1e40af;
+}
+
+.service-card:hover .category-consulting {
+  background: white;
+  color: #317cbf;
 }
 
 .category-ai {
@@ -230,19 +262,20 @@
 }
 
 .services-cta {
-  background: linear-gradient(135deg, rgba(49, 124, 191, 0.9), rgba(41, 106, 173, 0.9));
+  background: linear-gradient(135deg, #317cbf, #d3e2ee);
   border-radius: 20px;
-  padding: 3rem;
+  padding: 2rem 3rem;
   text-align: center;
-  color: white;
+  color: rgb(4, 2, 2);
   backdrop-filter: blur(5px);
   border: 1px solid rgba(255, 255, 255, 0.2);
+  position: relative; /* Added for absolute positioning of nav buttons */
 }
 
 .cta-content h3 {
   font-size: 2rem;
   font-weight: 700;
-  margin-bottom: 1rem;
+  margin-bottom: 0.5rem;
 }
 
 .cta-content p {
@@ -270,12 +303,115 @@
   transform: translateY(-2px);
 }
 
+/* Carousel Styles */
+.activities-carousel {
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+  border-radius: 15px;
+  margin-top: 1rem;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  background-color: rgba(255, 255, 255, 0.8); /* Added background for clarity */
+}
+
+.carousel-track {
+  display: flex;
+  transition: transform 0.5s ease;
+  will-change: transform;
+  cursor: grab;
+  user-select: none;
+}
+
+.carousel-track.grabbing {
+  cursor: grabbing;
+}
+
+.carousel-slide {
+  min-width: 100%;
+  position: relative;
+  flex-shrink: 0;
+}
+
+.carousel-slide img {
+  width: 100%;
+  height: 350px;
+  object-fit: cover;
+  display: block;
+  border-radius: 15px;
+}
+
+/* Navigation Arrows */
+.carousel-nav-button {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background-color: rgba(0, 0, 0, 0.5);
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.carousel-nav-button:hover {
+  background-color: rgba(0, 0, 0, 0.7);
+  transform: translateY(-50%) scale(1.1);
+}
+
+.carousel-prev {
+  left: 10px;
+}
+
+.carousel-next {
+  right: 10px;
+}
+
+.carousel-nav-button svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* Navigation Dots */
+.carousel-dots {
+  display: flex;
+  justify-content: center;
+  margin-top: 1rem;
+  gap: 0.5rem;
+  position: absolute; /* Position relative to the carousel container */
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+}
+
+.carousel-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.7);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(0, 0, 0, 0.3); /* Added for better visibility */
+}
+
+.carousel-dot.active {
+  background: #317cbf;
+  transform: scale(1.3);
+  border-color: #317cbf;
+}
+
 @media (max-width: 768px) {
   .services-section {
     padding: 4rem 0;
     min-height: auto;
   }
-  
+
   .services-container {
     padding: 0 1rem;
   }
@@ -294,10 +430,35 @@
   }
 
   .services-cta {
-    padding: 2rem;
+    padding: 1.5rem 2rem;
   }
 
   .cta-content h3 {
     font-size: 1.5rem;
+  }
+
+  /* Mobile Carousel Adjustments */
+  .carousel-slide img {
+    height: 250px;
+  }
+
+  .cta-content h3 {
+    margin-bottom: 0.5rem;
+  }
+
+  .carousel-nav-button {
+    width: 30px;
+    height: 30px;
+  }
+
+  .carousel-nav-button svg {
+    width: 15px;
+    height: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .carousel-slide img {
+    height: 220px;
   }
 }
