@@ -1,0 +1,40 @@
+<section id="products" class="products-section">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Our Products</h2>
+      <p class="section-subtitle">Innovative AI-powered solutions tailored for your business needs</p>
+      <div class="status-badge">{{ status }}</div>
+    </div>
+
+    <div class="products-grid">
+      <div class="product-card" *ngFor="let product of products">
+        <div class="product-content">
+          <h3 class="product-title">{{ product.title }}</h3>
+          <div class="product-arrow">→</div>
+          <p class="product-description">{{ product.description }}</p>
+        </div>
+        <div class="product-footer">
+          <span class="product-status">{{ product.status }}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <!-- Back to Top Button -->
+  <button
+    class="back-to-top"
+    (click)="scrollToTop()"
+    [ngClass]="{ visible: showBackToTop }"
+  >
+    <svg
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="2"
+    >
+      <path d="M12 19V5M5 12l7-7 7 7" />
+    </svg>
+  </button>
+</section>

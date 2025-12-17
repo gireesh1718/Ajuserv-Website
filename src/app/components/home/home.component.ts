@@ -6,7 +6,7 @@ import { ProjectsComponent } from '../projects/projects.component';
 import { AboutComponent } from '../about/about.component';
 import { ContactComponent } from '../contact/contact.component';
 import { AnimationService } from '../../services/animation.service';
-import { ExpertTeamComponent } from '../expert-team/expert-team.component';
+// import { ExpertTeamComponent } from '../expert-team/expert-team.component';
 
 @Component({
   selector: 'app-home',
@@ -17,26 +17,26 @@ import { ExpertTeamComponent } from '../expert-team/expert-team.component';
     ServicesComponent,
     ProjectsComponent,
     AboutComponent,
-    ExpertTeamComponent,
+    // ExpertTeamComponent,
     ContactComponent,
   ],
   template: `
-    <div id="home">
+    <div id="home" class="section-wrapper">
       <app-hero></app-hero>
     </div>
-    <div id="services">
+    <div id="services" class="section-wrapper section-transition">
       <app-services></app-services>
     </div>
-    <div id="projects">
+    <div id="solutions" class="section-wrapper section-transition">
       <app-projects></app-projects>
     </div>
-    <div id="about">
+    <div id="about" class="section-wrapper section-transition">
       <app-about></app-about>
     </div>
-    <div id="expert-team">
+    <!-- <div id="expert-team" class="section-wrapper section-transition">
        <app-expert-team></app-expert-team>
-    </div>
-    <div id="contact">
+    </div> -->
+    <div id="contact" class="section-wrapper section-transition">
       <app-contact></app-contact>
     </div>
   `,

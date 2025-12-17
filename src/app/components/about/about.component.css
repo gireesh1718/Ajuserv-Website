@@ -1,6 +1,29 @@
 .about-section {
   padding: 6rem 0;
   background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+  transition: background 0.3s ease;
+}
+
+/* Dark theme - About section */
+:host-context(.dark-theme) .about-section {
+  background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+}
+
+/* Dark theme - About text colors */
+:host-context(.dark-theme) .section-title {
+  color: #f1f5f9 !important;
+}
+
+:host-context(.dark-theme) .section-description,
+:host-context(.dark-theme) .about-text,
+:host-context(.dark-theme) .feature-description,
+:host-context(.dark-theme) .stat-description {
+  color: #cbd5e1 !important;
+}
+
+:host-context(.dark-theme) .feature-title,
+:host-context(.dark-theme) .stat-number {
+  color: #f1f5f9 !important;
 }
 
 .about-container {
@@ -84,6 +107,31 @@
 .about-visual {
   position: relative;
   height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.about-image:hover {
+  transform: scale(1.02);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
+}
+
+:host-context(.dark-theme) .about-image {
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+}
+
+:host-context(.dark-theme) .about-image:hover {
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
 }
 
 .visual-card {
@@ -93,6 +141,14 @@
   padding: 1.5rem;
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
   border: 1px solid #e2e8f0;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Dark theme - Visual cards */
+:host-context(.dark-theme) .visual-card {
+  background: rgba(30, 41, 59, 0.8);
+  border-color: rgba(51, 65, 85, 0.4);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
 }
 
 .main-card {
@@ -138,6 +194,7 @@
   font-size: 1.25rem;
   font-weight: 700;
   color: #1e293b;
+  transition: color 0.3s ease;
 }
 
 .status-indicator {
@@ -168,11 +225,13 @@
   font-size: 1.5rem;
   font-weight: 800;
   color: #667eea;
+  transition: color 0.3s ease;
 }
 
 .metric-label {
   font-size: 0.875rem;
   color: #64748b;
+  transition: color 0.3s ease;
 }
 
 .mini-chart {
@@ -202,6 +261,7 @@
   font-size: 0.75rem;
   color: #64748b;
   font-weight: 600;
+  transition: color 0.3s ease;
 }
 
 .tech-stack {
@@ -240,7 +300,7 @@
   text-align: center;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
   border: 1px solid #e2e8f0;
-  transition: transform 0.3s ease;
+  transition: transform 0.3s ease, background-color 0.3s ease, border-color 0.3s ease;
 }
 
 .stat-card:hover {
@@ -258,92 +318,70 @@
   font-weight: 800;
   color: #1e293b;
   margin-bottom: 0.5rem;
+  transition: color 0.3s ease;
 }
 
 .stat-label {
   color: #64748b;
   font-weight: 500;
+  transition: color 0.3s ease;
 }
 
-.team-section {
-  margin-top: 4rem;
-  margin-bottom: 4rem;
-}
-
-.team-header {
-  text-align: center;
-  margin-bottom: 2rem;
-}
-
-.team-title {
-  font-size: 2.5rem;
-  font-weight: 700;
-  color: #1e293b;
-  margin-bottom: 1rem;
-}
-
-.team-description {
-  font-size: 1.125rem;
-  color: #64748b;
-}
-
-.carousel-container {
-  overflow: hidden;
-  width: 100%;
-  max-width: 1250px;
-  margin: 2rem auto;
-  margin-top: 5%;
-  position: relative;
-}
-
-.carousel {
-  display: flex;
-  transition: transform 0.5s ease-in-out;
-}
-
-.carousel-item {
-  flex: 0 0 20%; /* Five cards visible on desktop */
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 0.05rem; /* Minimal spacing between cards */
-}
-
-.carousel-card {
+/* Dark theme - Stats cards */
+:host-context(.dark-theme) .stat-card {
   background: white;
-  border-radius: 8px;
-  padding: 0.6rem;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-  border: 1px solid #e2e8f0;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  width: 100%;
-  max-width: 160px; /* Increased card width */
-  height: 70px; /* Increased card height */
+  border-color: rgba(139, 92, 246, 0.3);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
 }
 
-.carousel-item img {
-  max-height: 50px; /* Increased logo height */
-  max-width: 100%;
-  object-fit: contain;
+:host-context(.dark-theme) .stat-card:hover {
+  background: white;
+  border-color: rgba(139, 92, 246, 0.5);
+  box-shadow: 0 8px 30px rgba(139, 92, 246, 0.2);
 }
+
+:host-context(.dark-theme) .stat-number {
+  color: #000000 !important;
+}
+
+:host-context(.dark-theme) .stat-label {
+  color: #000000 !important;
+}
+
+:host-context(.dark-theme) .stat-icon {
+  color: #8b5cf6;
+}
+
+
+/* Dark theme - Visual card content */
+:host-context(.dark-theme) .card-header h3 {
+  color: #f1f5f9 !important;
+}
+
+:host-context(.dark-theme) .metric-value {
+  color: #8b5cf6 !important;
+}
+
+:host-context(.dark-theme) .metric-label {
+  color: #cbd5e1 !important;
+}
+
+:host-context(.dark-theme) .chart-label {
+  color: #cbd5e1 !important;
+}
+
+/* Dark theme - Highlight content */
+:host-context(.dark-theme) .highlight-content h4 {
+  color: #f1f5f9 !important;
+}
+
+:host-context(.dark-theme) .highlight-content p {
+  color: #cbd5e1 !important;
+}
+
 
 /* Tablet (768px to 1023px) */
 @media (min-width: 768px) and (max-width: 1023px) {
-  .carousel-item {
-    flex: 0 0 33.33%; /* Three cards visible on tablet */
-  }
-
-  .carousel-card {
-    max-width: 140px; /* Increased card width */
-    height: 60px; /* Increased card height */
-    padding: 0.5rem;
-  }
-
-  .carousel-item img {
-    max-height: 45px; /* Increased logo height */
-  }
   .card-header h3 {
   font-size: 0.6rem;
   font-weight: bold;
@@ -407,7 +445,14 @@
   }
 
   .about-visual {
-    height: 200px;
+    height: 300px;
+    margin-top: 2rem;
+  }
+  
+  .about-image {
+    height: 100%;
+    width: 100%;
+    object-fit: contain;
   }
   .card-header h3 {
   font-size: 0.6rem;
@@ -468,19 +513,6 @@
     max-width: 70%;
   }
 
-  .carousel-item {
-    flex: 0 0 100%; /* One card visible on mobile */
-  }
-
-  .carousel-card {
-    max-width: 120px; /* Increased card width */
-    height: 50px; /* Increased card height */
-    padding: 0.4rem;
-  }
-
-  .carousel-item img {
-    max-height: 40px; /* Increased logo height */
-  }
   
 
 }
@@ -501,4 +533,6 @@
   }
   
 }
+
+
 

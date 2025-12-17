@@ -9,18 +9,22 @@ import { CookieService } from 'ngx-cookie-service';
   templateUrl: './hero.component.html',
   styleUrls: ['./hero.component.css']
 })
-export class HeroComponent implements OnInit, OnDestroy { // Implement OnDestroy
+export class HeroComponent implements OnInit, OnDestroy {
   particles: any[] = [];
   showBackToTop = false;
-  botState: 'hidden' | 'entering' | 'displaying' | 'exiting' = 'hidden'; // More granular bot state
-
-  private botEnterTimeout: any; // To clear timeout on component destruction
-  private botDisplayTimeout: any;
-  private botExitTimeout: any;
 
   @HostListener('window:scroll', [])
   onWindowScroll() {
     this.showBackToTop = window.pageYOffset > 300;
+    
+    // Re-trigger animations when scrolling back to the top
+    if (window.pageYOffset < 100) {
+      setTimeout(() => {
+        if (typeof (window as any).AOS !== 'undefined') {
+          (window as any).AOS.refresh();
+        }
+      }, 100);
+    }
   }
 
   scrollToTop() {
@@ -28,6 +32,15 @@ export class HeroComponent implements OnInit, OnDestroy { // Implement OnDestroy
       top: 0,
       behavior: 'smooth'
     });
+    
+    // Refresh animations after scrolling to top
+    setTimeout(() => {
+      if (typeof (window as any).AOS !== 'undefined') {
+        (window as any).AOS.refresh();
+      }
+      // Force re-initialization of particles if needed
+      this.generateParticles();
+    }, 800);
   }
 
   showCookieBanner = !sessionStorage.getItem('cookiesPreference');
@@ -46,25 +59,40 @@ export class HeroComponent implements OnInit, OnDestroy { // Implement OnDestroy
 
   ngOnInit() {
     this.generateParticles();
-    this.initiateBotAnimation(); // Call the new method to manage bot animation
+    this.initializeHeroSection();
+  }
+
+  private initializeHeroSection() {
+    // Ensure AOS is properly initialized for this component
+    setTimeout(() => {
+      if (typeof (window as any).AOS !== 'undefined') {
+        (window as any).AOS.refresh();
+      }
+    }, 300);
   }
 
   ngOnDestroy() {
-    // Clear timeouts to prevent memory leaks if the component is destroyed
-    clearTimeout(this.botEnterTimeout);
-    clearTimeout(this.botDisplayTimeout);
-    clearTimeout(this.botExitTimeout);
+    // Component cleanup if needed
   }
 
   generateParticles() {
-    for (let i = 0; i < 50; i++) {
+    // Reduce particles based on device performance
+    const particleCount = this.getParticleCount();
+    for (let i = 0; i < particleCount; i++) {
       this.particles.push({
         x: Math.random() * 100,
         y: Math.random() * 100,
-        size: Math.random() * 4 + 1,
-        speed: Math.random() * 2 + 1
+        size: Math.random() * 3 + 1,
+        speed: Math.random() * 1.5 + 0.5
       });
     }
+  }
+
+  private getParticleCount(): number {
+    const width = window.innerWidth;
+    if (width < 768) return 15; // Mobile
+    if (width < 1024) return 25; // Tablet
+    return 35; // Desktop (reduced from 50)
   }
 
   scrollToProjects() {
@@ -72,25 +100,5 @@ export class HeroComponent implements OnInit, OnDestroy { // Implement OnDestroy
     if (element) {
       element.scrollIntoView({ behavior: 'smooth' });
     }
-  }
-
-  initiateBotAnimation() {
-    // Phase 1: Bot enters after a delay (e.g., 0.5 seconds after page load)
-    this.botEnterTimeout = setTimeout(() => {
-      this.botState = 'entering';
-
-      // Phase 2: Bot displays for a duration (e.g., 3 seconds)
-      this.botDisplayTimeout = setTimeout(() => {
-        this.botState = 'exiting';
-
-        // Phase 3: Bot disappears (animation duration in CSS)
-        // Then set to hidden completely after exit animation finishes
-        const exitAnimationDuration = 1000; // Match .bot-figure.exiting transition duration in CSS
-        this.botExitTimeout = setTimeout(() => {
-          this.botState = 'hidden';
-        }, exitAnimationDuration);
-
-      }, 3000); // Bot stays in the middle for 3 seconds
-    }, 500); // Initial delay before bot starts entering
   }
 }

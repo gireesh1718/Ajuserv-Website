@@ -1,4 +1,4 @@
-<section class="hero">
+<section id="home" class="hero">
   <img
     src="/assets/Home_Bg11.jpg"
     alt="Abstract tech background"
@@ -19,22 +19,22 @@
   </div>
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <div class="hero-container">
-    <div class="hero-content animate-on-scroll">
+    <div class="hero-content animate-on-scroll" data-aos="fade-right" data-aos-duration="1000">
       <h1 class="hero-title">
         Transforming Ideas into
         <span class="gradient-text">Intelligent Reality</span>
       </h1>
 
-      <p class="hero-description">
-        We build cutting-edge AI solutions and modern web applications that
+      <p class="hero-description" data-aos="fade-up" data-aos-delay="200">
+        We build cutting-edge AI solutions and Microsoft tech solutions that
         drive innovation and accelerate business growth. From machine learning
         models to enterprise platforms, we turn complex challenges into elegant
         solutions.
       </p>
 
-      <div class="hero-stats">
+      <div class="hero-stats" data-aos="fade-up" data-aos-delay="400">
         <div class="stat">
-          <span class="stat-number">50+</span>
+          <span class="stat-number">20+</span>
           <span class="stat-label">Projects Delivered</span>
         </div>
         <div class="stat">
@@ -43,11 +43,11 @@
         </div>
         <div class="stat">
           <span class="stat-number">25+</span>
-          <span class="stat-label">AI Models Demployed</span>
+          <span class="stat-label">AI Models Deployed</span>
         </div>
       </div>
 
-      <div class="hero-actions">
+      <div class="hero-actions" data-aos="fade-up" data-aos-delay="600">
         <button class="btn-primary" (click)="scrollToProjects()">
           View Our Work
           <svg
@@ -77,60 +77,11 @@
       </div>
     </div>
 
-    <div class="hero-visual animate-on-scroll">
-      <div class="floating-card card-1">
-        <div class="card-content">
-          <div class="card-icon">🤖</div>
-          <h3>AI Analytics</h3>
-          <div class="progress-bar">
-            <div class="progress" style="width: 87%"></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="floating-card card-2">
-        <div class="card-content">
-          <div class="card-icon">📊</div>
-          <h3>Performance</h3>
-          <div class="chart">
-            <div class="bar" style="height: 60%"></div>
-            <div class="bar" style="height: 80%"></div>
-            <div class="bar" style="height: 40%"></div>
-            <div class="bar" style="height: 90%"></div>
-          </div>
-        </div>
-      </div>
-
-      <div class="floating-card card-3">
-        <div class="card-content">
-          <div class="card-icon">⚡</div>
-          <h3>Speed Boost</h3>
-          <div class="metric">
-            <span class="metric-value">3.2x</span>
-            <span class="metric-unit">Faster</span>
-          </div>
-        </div>
-      </div>
+    <div class="hero-visual animate-on-scroll" data-aos="fade-left" data-aos-duration="1000">
+      <img src="/assets/HeroBot.gif" alt="Hero visual" class="hero-image" />
     </div>
   </div>
 
-  <div
-    class="walking-bot-container"
-    [ngClass]="{
-      'entering': botState === 'entering',
-      'displaying': botState === 'displaying',
-      'exiting': botState === 'exiting'
-    }"
-  >
-    <div class="bot-figure">
-      <img
-        src="assets/Bot1.gif"
-        alt="Ajuserv Bot"
-        class="bot-image"
-      />
-      <div class="bot-banner">Hello, Welcome to Ajuserv..!</div>
-    </div>
-  </div>
 </section>
 
 <!-- <div class="section-divider">
@@ -155,7 +106,7 @@
     </p>
 
     <div class="cookie-buttons">
-      <button class="reject-btn" (click)="rejectCookies()">Reject All</button>
+      <button class="reject-btn" (click)="rejectCookies()">Reject All Cookies</button>
       <button
         class="accept-btn"
         (click)="acceptCookies()"

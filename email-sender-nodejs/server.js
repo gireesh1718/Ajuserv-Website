@@ -1,41 +1,69 @@
-// backend/server.js
+// server.js
+
 const express = require('express');
-const bodyParser = require('body-parser');
+const bodyParser = require('body-parser'); // optional if needed for JSON
 const nodemailer = require('nodemailer');
 const cors = require('cors');
-require('dotenv').config(); // Load environment variables from .env file
+const path = require('path');
+require('dotenv').config();
 
 const app = express();
-const port = process.env.PORT || 3000; // Use port from environment or default to 3000
+const port = process.env.PORT || 8501;
 
 // Middleware
-app.use(cors()); // Enable CORS for all routes
-app.use(bodyParser.json()); // Parse JSON request bodies
+app.use(express.json());
+app.use(cors({
+  origin: function (origin, callback) {
+    const allowedOrigins = [
+      'http://103.69.28.100:14501',
+      'https://ajuserv.com',
+      'http://172.16.150.115:8501',
+    ];
+    if (!origin || allowedOrigins.includes(origin)) {
+      callback(null, true);
+    } else {
+      callback(new Error('CORS not allowed for this origin'));
+    }
+  }
+}));
 
-// Configure Nodemailer
-const transporter = nodemailer.createTransport({
-    service: 'gmail', // You can use other services like 'Outlook365' or SMTP
+// Email Transporter
+const createTransporter = () => {
+  return nodemailer.createTransport({
+    service: 'gmail',
     auth: {
-        user: process.env.EMAIL_USER, // Your Gmail address (ajuservitsolutions@gmail.com)
-        pass: process.env.EMAIL_PASS // Your App Password for Gmail
+      user: process.env.EMAIL_USER,
+      pass: process.env.EMAIL_PASS
+    },
+    tls: {
+      rejectUnauthorized: false
     }
-});
+  });
+};
 
-// API endpoint to handle contact form submission
-app.post('/send-email', (req, res) => {
-    const { name, email, subject, message } = req.body;
+// Email Validator
+const isValidEmail = (email) => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
 
-    // Basic validation
-    if (!name || !email || !subject || !message) {
-        return res.status(400).json({ message: 'All required fields must be filled.' });
-    }
+// POST: Contact form endpoint
+app.post('/send-email', async (req, res) => {
+  const { name, email, subject, message } = req.body;
 
+  if (!name || !email || !subject || !message) {
+    return res.status(400).json({ message: 'All fields are required' });
+  }
+
+  if (!isValidEmail(email)) {
+    return res.status(400).json({ message: 'Invalid email format' });
+  }
+
+  try {
+    const transporter = createTransporter();
     const mailOptions = {
-        from: process.env.EMAIL_USER, // Sender address
-        to: 'ajuservitsolutions@gmail.com', // Recipient address
-        subject: `New Contact Form Submission: ${subject}`,
-        html: `
-            <h3>Contact Details</h3>
+      from: `"Website Contact" <${process.env.EMAIL_USER}>`,
+      to: 'ajuservitsolutions@gmail.com',
+      subject: `New Contact: ${subject}`,
+      html: `
+        <h3>Contact Details</h3>
             <table border="1" style="border-collapse: collapse; width: 100%;">
                 <tr>
                     <td style="padding: 8px; border: 1px solid #ddd;"><b>Full Name:</b></td>
@@ -56,19 +84,34 @@ app.post('/send-email', (req, res) => {
             </table>
             <p>This email was sent from the contact form on your website.</p>
         `
+ 
     };
 
-    transporter.sendMail(mailOptions, (error, info) => {
-        if (error) {
-            console.error('Error sending email:', error);
-            return res.status(500).json({ message: 'Error sending email', error: error.message });
-        }
-        console.log('Email sent: ' + info.response);
-        res.status(200).json({ message: 'Message sent successfully!' });
-    });
+    await transporter.sendMail(mailOptions);
+    res.status(200).json({ message: 'Message sent successfully!' });
+
+  } catch (error) {
+    console.error('Email error:', error);
+    res.status(500).json({ message: 'Error sending message', error: error.message });
+  }
+});
+
+// Serve frontend (Angular) in production
+if (process.env.NODE_ENV === 'production') {
+  app.use(express.static(path.join(__dirname, '../dist/AjuservWebsite')));
+
+  app.get('*', (req, res) => {
+    res.sendFile(path.join(__dirname, '../dist/AjuservWebsite/index.html'));
+  });
+}
+
+// Health check endpoint
+app.get('/health', (req, res) => {
+  res.status(200).send('Server is healthy');
 });
 
 // Start the server
 app.listen(port, () => {
-    console.log(`Server is running on http://localhost:${port}`);
+  console.log(`Server running on port ${port}`);
+  console.log(`Environment: ${process.env.NODE_ENV || 'development'}`);
 });

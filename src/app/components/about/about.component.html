@@ -31,7 +31,7 @@
           <div class="highlight" data-aos="fade-right" data-aos-delay="300">
             <div class="highlight-icon">🔬</div>
             <div class="highlight-content">
-              <h4>Projects</h4>
+              <h4>Solutions</h4>
               <p>Continually pushing the boundary</p>
             </div>
           </div>
@@ -39,74 +39,13 @@
       </div>
 
       <div class="about-visual" data-aos="fade-up">
-        <div class="visual-card main-card">
-          <div class="card-header">
-            <h3>Our Impact</h3>
-            <div class="status-indicator"></div>
-          </div>
-          <div class="impact-metrics">
-            <div class="metric">
-              <span class="metric-value">2.5M+</span>
-              <span class="metric-label">Users Reached</span>
-            </div>
-            <div class="metric">
-              <span class="metric-value">99.9%</span>
-              <span class="metric-label">Uptime</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="visual-card floating-card-1">
-          <div class="mini-chart">
-            <div class="chart-bars">
-              <div class="bar" style="height: 40%"></div>
-              <div class="bar" style="height: 70%"></div>
-              <div class="bar" style="height: 90%"></div>
-              <div class="bar" style="height: 60%"></div>
-            </div>
-            <span class="chart-label">Growth</span>
-          </div>
-        </div>
-
-        <div class="visual-card floating-card-2">
-          <div class="tech-stack">
-            <div class="tech-icon">AI</div>
-            <div class="tech-icon">ML</div>
-            <div class="tech-icon">DL</div>
-          </div>
-        </div>
+        <img src="assets/About.png" alt="About Us" class="about-image" loading="lazy">
       </div>
     </div>
 
-    <div class="stats-section" data-aos="fade-up">
-      <div class="stats-grid">
-        <div *ngFor="let stat of stats; let i = index" class="stat-card" data-aos="fade-up"
-          [attr.data-aos-delay]="i * 200">
-          <div class="stat-icon">{{ stat.icon }}</div>
-          <div class="stat-number">{{ stat.number }}</div>
-          <div class="stat-label">{{ stat.label }}</div>
-        </div>
-      </div>
-    </div>
+    <app-container-grid></app-container-grid>
 
 
-    <div class="team-section">
-      <div class="team-header" data-aos="fade-up" data-aos-delay="200">
-        <h3 class="team-title">Our Client</h3>
-        <p class="team-description">
-          Collaborating with industry leaders to deliver exceptional solutions
-        </p>
-      </div>
-
-      <div class="carousel-container">
-        <div class="carousel" [style.transform]="'translateX(' + (-currentIndex * (100 / visibleCards)) + '%)'">
-          <div *ngFor="let partner of partners" class="carousel-item">
-            <div class="carousel-card">
-              <img [src]="partner.image" [alt]="partner.name" loading="lazy">
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
+    <app-our-clients></app-our-clients>
   </div>
 </section>
